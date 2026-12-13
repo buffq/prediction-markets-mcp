@@ -1,0 +1,125 @@
+{
+  "cursor": "EhIKEAcrxbqlmbWrjZPczpk-Z0oaDAj6qfbYBhCY3ZChAg",
+  "trades": [
+    {
+      "count_fp": "1.62",
+      "created_time": "2026-12-12T18:39:54.661707Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.4000",
+      "taker_book_side": "bid",
+      "taker_outcome_side": "yes",
+      "taker_side": "yes",
+      "ticker": "KXBTC15M-26DEC121345-45",
+      "trade_id": "072bc5ba-2ee9-bc9c-8744-8878d79f4e9d",
+      "yes_price_dollars": "0.6000"
+    },
+    {
+      "count_fp": "8.10",
+      "created_time": "2026-12-12T18:39:54.632464Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.4000",
+      "taker_book_side": "bid",
+      "taker_outcome_side": "yes",
+      "taker_side": "yes",
+      "ticker": "KXBTC15M-26DEC121345-45",
+      "trade_id": "072bc5ba-2ee9-a5b4-00d1-d11150f2f5cd",
+      "yes_price_dollars": "0.6000"
+    },
+    {
+      "count_fp": "26.00",
+      "created_time": "2026-12-12T18:39:54.625473Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.7000",
+      "taker_book_side": "bid",
+      "taker_outcome_side": "yes",
+      "taker_side": "yes",
+      "ticker": "KXINTERCUPADVANCE-26DEC12PALMAM-MAM",
+      "trade_id": "072bc5bd-2d49-9a83-c18b-a7fa390bad2b",
+      "yes_price_dollars": "0.3000"
+    },
+    {
+      "count_fp": "8.95",
+      "created_time": "2026-12-12T18:39:54.625473Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.7000",
+      "taker_book_side": "bid",
+      "taker_outcome_side": "yes",
+      "taker_side": "yes",
+      "ticker": "KXINTERCUPADVANCE-26DEC12PALMAM-MAM",
+      "trade_id": "072bc5bc-13d9-9ce8-ee5d-7aba26db6c64",
+      "yes_price_dollars": "0.3000"
+    },
+    {
+      "count_fp": "769.23",
+      "created_time": "2026-12-12T18:39:54.611188Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.9976",
+      "taker_book_side": "bid",
+      "taker_outcome_side": "yes",
+      "taker_side": "yes",
+      "ticker": "KXMVECROSSCATEGORY-S2026PQAK3J6N3DBXFP4G-O2GVHUNEG",
+      "trade_id": "072bc5ba-32d1-be85-660c-a9b52a9235f6",
+      "yes_price_dollars": "0.0024"
+    },
+    {
+      "count_fp": "909.09",
+      "created_time": "2026-12-12T18:39:54.61092Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.9973",
+      "taker_book_side": "bid",
+      "taker_outcome_side": "yes",
+      "taker_side": "yes",
+      "ticker": "KXMVECROSSCATEGORY-S20267ST4UDZFTTCUWMMY-EEOPEJV6T",
+      "trade_id": "072bc5ba-22b1-aec4-c9a7-d43cb2ac3b10",
+      "yes_price_dollars": "0.0027"
+    },
+    {
+      "count_fp": "350.19",
+      "created_time": "2026-12-12T18:39:54.610831Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.9760",
+      "taker_book_side": "bid",
+      "taker_outcome_side": "yes",
+      "taker_side": "yes",
+      "ticker": "KXMVECROSSCATEGORY-S2026BGREOMROIQIQ5XHV-CYT2M3QIV",
+      "trade_id": "072bc5ba-32d1-b2a3-0af0-86a843a5d814",
+      "yes_price_dollars": "0.0240"
+    },
+    {
+      "count_fp": "0.01",
+      "created_time": "2026-12-12T18:39:54.606351Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.2400",
+      "taker_book_side": "ask",
+      "taker_outcome_side": "no",
+      "taker_side": "no",
+      "ticker": "KXNCAAMBTOTAL-26DEC12GTFLA-163",
+      "trade_id": "072bc5ba-a599-bc25-be02-07616a709bd7",
+      "yes_price_dollars": "0.7600"
+    },
+    {
+      "count_fp": "0.01",
+      "created_time": "2026-12-12T18:39:54.606351Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.2200",
+      "taker_book_side": "ask",
+      "taker_outcome_side": "no",
+      "taker_side": "no",
+      "ticker": "KXNCAAMBTOTAL-26DEC12GTFLA-163",
+      "trade_id": "072bc5ba-a599-b874-9c46-aab9d74ae455",
+      "yes_price_dollars": "0.7800"
+    },
+    {
+      "count_fp": "0.01",
+      "created_time": "2026-12-12T18:39:54.606351Z",
+      "is_block_trade": false,
+      "no_price_dollars": "0.2300",
+      "taker_book_side": "ask",
+      "taker_outcome_side": "no",
+      "taker_side": "no",
+      "ticker": "KXNCAAMBTOTAL-26DEC12GTFLA-163",
+      "trade_id": "072bc5ba-a599-b5ab-8d93-dcce993e674a",
+      "yes_price_dollars": "0.7700"
+    }
+  ]
+}

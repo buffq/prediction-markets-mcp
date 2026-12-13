@@ -1,0 +1,61 @@
+{
+  "name": "@buffq/prediction-markets-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "Fast, zero-API-key pure-HTTP Polymarket & Kalshi prediction markets CLI, ESM SDK, and local stdio MCP server with unified L2 orderbook depth, $1k slippage analytics, and deterministic cross-venue arbitrage spread radar.",
+  "license": "MIT",
+  "author": "buffq",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/buffq/prediction-markets-mcp.git"
+  },
+  "homepage": "https://github.com/buffq/prediction-markets-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/buffq/prediction-markets-mcp/issues"
+  },
+  "keywords": [
+    "polymarket",
+    "kalshi",
+    "prediction-markets",
+    "arbitrage",
+    "orderbook",
+    "clob",
+    "quant",
+    "trading",
+    "event-contracts",
+    "forecasting",
+    "mcp",
+    "model-context-protocol",
+    "cli",
+    "sdk",
+    "pure-http",
+    "ai-agents"
+  ],
+  "main": "./src/index.js",
+  "exports": "./src/index.js",
+  "bin": {
+    "prediction-markets-mcp": "bin/prediction-markets-mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "LICENSE",
+    "README.md",
+    "README_CN.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "start": "node bin/prediction-markets-mcp.js serve",
+    "test": "node --test tests/*.test.js",
+    "test:live": "node --test tests/live-smoke.mjs"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

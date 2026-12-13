@@ -1,0 +1,18 @@
+{
+  "capturedAt": "2026-12-12T18:40:00Z",
+  "source": "Official public Polymarket Gamma/CLOB & Kalshi Trade API v2 (zero API key)",
+  "files": [
+    "poly_events_top.json",
+    "poly_markets_top.json",
+    "poly_public_search.json",
+    "poly_tags.json",
+    "poly_clob_book.json",
+    "kalshi_events_open.json",
+    "kalshi_markets_non_mve.json",
+    "kalshi_markets_open.json",
+    "kalshi_orderbook.json",
+    "kalshi_orderbook_liquid.json",
+    "kalshi_series.json",
+    "kalshi_trades.json"
+  ]
+}

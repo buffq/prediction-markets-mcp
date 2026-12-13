@@ -1,0 +1,878 @@
+{
+  "series": [
+    {
+      "additional_prohibitions": [
+        "Current players, coaches, and staff of the league, association, or organization(s) governing the event. For college leagues/associations specifically, or where otherwise appropriate (as identified by the Exchange), this applies to current players/coaches/staff of the specific sport in <event> rather than the league/association as a whole (e.g., if the Division I Gonzaga Men’s Basketball Team is playing in <event>, this prohibition will restrict trades by current players/coaches/staff on NCAA Basketball, rather than all current players/coaches/staff in any NCAA sport).",
+        "Paid employees of the league and league participants",
+        "Owners of teams and the league",
+        "and household members and immediate family of all above",
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Sports"
+      ],
+      "category": "Sports",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/CITYSPORTSEXPAND.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/CITYSPORTSEXPAND.pdf",
+      "exchange_index": 3,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "custom",
+      "last_updated_ts": "2026-12-04T03:37:46.863053Z",
+      "settlement_sources": [
+        {
+          "name": "the Governing League",
+          "url": "https://www.nba.com"
+        },
+        {
+          "name": "Fox Sports",
+          "url": "https://www.foxsports.com"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com"
+        }
+      ],
+      "tags": [
+        "Basketball"
+      ],
+      "ticker": "KXCITYNBAEXPAND",
+      "title": "Cities NBA expand"
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Politics"
+      ],
+      "category": "Politics",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/CONGESTION.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/CONGESTION.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "custom",
+      "last_updated_ts": "2026-10-15T08:00:30.718899Z",
+      "settlement_sources": [
+        {
+          "name": "City of New York",
+          "url": "https://www.nyc.gov/office-of-the-mayor/news.page"
+        },
+        {
+          "name": "Governor of New York",
+          "url": "https://www.governor.ny.gov/"
+        },
+        {
+          "name": "State of New York",
+          "url": "https://www.ny.gov/"
+        },
+        {
+          "name": "City of New York",
+          "url": "https://www.nyc.gov/"
+        }
+      ],
+      "tags": null,
+      "ticker": "KXCONGESTION",
+      "title": "Congestion tax NYC"
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Entertainment"
+      ],
+      "category": "Entertainment",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/RTTV.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/RTTV.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "custom",
+      "last_updated_ts": "2026-10-15T08:14:10.229686Z",
+      "settlement_sources": [
+        {
+          "name": "Rotten Tomatoes",
+          "url": "https://www.rottentomatoes.com/"
+        }
+      ],
+      "tags": [
+        "Rotten Tomatoes",
+        "Television"
+      ],
+      "ticker": "KXRTOBX",
+      "title": "Outer Banks"
+    },
+    {
+      "additional_prohibitions": [
+        "Current players, coaches, and staff of the league, association, or organization(s) governing the event. For college leagues/associations specifically, or where otherwise appropriate (as identified by the Exchange), this applies to current players/coaches/staff of the specific sport in <event> rather than the league/association as a whole (e.g., if the Division I Gonzaga Men’s Basketball Team is playing in <event>, this prohibition will restrict trades by current players/coaches/staff on NCAA Basketball, rather than all current players/coaches/staff in any NCAA sport).",
+        "Paid employees of the league and league participants",
+        "Owners of teams and the league",
+        "and household members and immediate family of all above",
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Sports"
+      ],
+      "category": "Sports",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/SOCCERBTTS.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/SOCCERBTTS.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "custom",
+      "last_updated_ts": "2026-10-15T08:08:18.921908Z",
+      "settlement_sources": [
+        {
+          "name": "FIFA",
+          "url": "https://www.fifa.com"
+        }
+      ],
+      "tags": [
+        "Soccer"
+      ],
+      "ticker": "KXCOUPEDEFRANCEBTTS",
+      "title": "BTTS"
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Economics"
+      ],
+      "category": "Economics",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/ECONSTAT.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/ECONSTAT.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "monthly",
+      "last_updated_ts": "2026-12-08T23:38:45.953009Z",
+      "settlement_sources": [
+        {
+          "name": "Bureau of Labor Statistics- Employment Situation",
+          "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+        },
+        {
+          "name": "Bureau of Labor Statistics- Consumer Price Index",
+          "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+        }
+      ],
+      "tags": [
+        "Inflation"
+      ],
+      "ticker": "KXUSPPIYOY",
+      "title": "US PPI YoY in [month]"
+    },
+    {
+      "additional_prohibitions": [
+        "Current players, coaches, and staff of the league, association, or organization(s) governing the event. For college leagues/associations specifically, or where otherwise appropriate (as identified by the Exchange), this applies to current players/coaches/staff of the specific sport in <event> rather than the league/association as a whole (e.g., if the Division I Gonzaga Men’s Basketball Team is playing in <event>, this prohibition will restrict trades by current players/coaches/staff on NCAA Basketball, rather than all current players/coaches/staff in any NCAA sport).",
+        "Paid employees of the league and league participants",
+        "Owners of teams and the league",
+        "and household members and immediate family of all above",
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Sports"
+      ],
+      "category": "Sports",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/ESPORTS.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/ESPORTS.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "one_off",
+      "last_updated_ts": "2026-10-15T08:08:18.921908Z",
+      "settlement_sources": [
+        {
+          "name": "Riot Games",
+          "url": "https://lolesports.com/en-GB/tournament/113470835034591734/stage/113470862151614513"
+        },
+        {
+          "name": "VALORANT Esports ",
+          "url": "https://valorantesports.com/en-SG/tournament/113482053125573837/stage/113482257443381258"
+        }
+      ],
+      "tags": [
+        "Esports"
+      ],
+      "ticker": "KXEWCVALORANT",
+      "title": "VALORANT featured at 2025 Esports World Cup"
+    },
+    {
+      "additional_prohibitions": [
+        "Current players, coaches, and staff of the league, association, or organization(s) governing the event. For college leagues/associations specifically, or where otherwise appropriate (as identified by the Exchange), this applies to current players/coaches/staff of the specific sport in <event> rather than the league/association as a whole (e.g., if the Division I Gonzaga Men’s Basketball Team is playing in <event>, this prohibition will restrict trades by current players/coaches/staff on NCAA Basketball, rather than all current players/coaches/staff in any NCAA sport).",
+        "Paid employees of the league and league participants",
+        "Owners of teams and the league",
+        "and household members and immediate family of all above",
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Sports"
+      ],
+      "category": "Sports",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/SOCCERTEAMLEADINGSCORER.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/SOCCERTEAMLEADINGSCORER.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "custom",
+      "last_updated_ts": "2026-10-15T08:14:10.229686Z",
+      "settlement_sources": [
+        {
+          "name": "FIFA",
+          "url": "https://www.fifa.com"
+        }
+      ],
+      "tags": [
+        "Soccer"
+      ],
+      "ticker": "KXWCTEAMLEADGOAL",
+      "title": "World Cup Team Top Scorer"
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract.",
+        "Any candidate currently listed as a market within this event"
+      ],
+      "categories": [
+        "Elections"
+      ],
+      "category": "Elections",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/ELECTIONMOV.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/ELECTIONMOV.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "one_off",
+      "last_updated_ts": "2026-12-03T17:13:58.257875Z",
+      "settlement_sources": [
+        {
+          "name": "Camden Council Returning Officer",
+          "url": "https://www.camden.gov.uk/parliamentary-election-results"
+        }
+      ],
+      "tags": [
+        "International elections"
+      ],
+      "ticker": "KXHOLBORNLABMOV",
+      "title": "Holborn and St Pancras Labour margin of victory"
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Health"
+      ],
+      "category": "Health",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/EUCOV.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/EUCOV.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "weekly",
+      "last_updated_ts": "2026-10-15T08:02:28.792359Z",
+      "settlement_sources": [
+        {
+          "name": "European Centre for Disease Prevention and Control",
+          "url": "https://www.ecdc.europa.eu/en/publications-data/data-daily-new-cases-covid-19-eueea-country"
+        }
+      ],
+      "tags": null,
+      "ticker": "KXCASEWDE",
+      "title": "Germany COVID case average"
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Economics"
+      ],
+      "category": "Economics",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/ECONSTAT.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/ECONSTAT.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "custom",
+      "last_updated_ts": "2026-12-08T23:38:45.688341Z",
+      "settlement_sources": [
+        {
+          "name": "Trading Economics",
+          "url": "https://tradingeconomics.com/france/gdp-growth-annual"
+        }
+      ],
+      "tags": [
+        "GDP"
+      ],
+      "ticker": "KXFRGDPYOYP",
+      "title": "France GDP Growth Rate YoY Prel (quarterly)"
+    },
+    {
+      "additional_prohibitions": [
+        "Current players, coaches, and staff of the league, association, or organization(s) governing the event. For college leagues/associations specifically, or where otherwise appropriate (as identified by the Exchange), this applies to current players/coaches/staff of the specific sport in <event> rather than the league/association as a whole (e.g., if the Division I Gonzaga Men’s Basketball Team is playing in <event>, this prohibition will restrict trades by current players/coaches/staff on NCAA Basketball, rather than all current players/coaches/staff in any NCAA sport).",
+        "Paid employees of the league and league participants",
+        "Owners of teams and the league",
+        "and household members and immediate family of all above",
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Sports"
+      ],
+      "category": "Sports",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/ACHIEVEMENTS.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/ACHIEVEMENTS.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "custom",
+      "last_updated_ts": "2026-12-06T20:44:28.494968Z",
+      "settlement_sources": [
+        {
+          "name": "ESPN",
+          "url": "https://espn.com"
+        },
+        {
+          "name": "the league governing the game",
+          "url": "https://www.nfl.com/"
+        }
+      ],
+      "tags": null,
+      "ticker": "KXNFLPROBOWLWIN",
+      "title": "Pro Football Pro Bowl Game"
+    },
+    {
+      "additional_prohibitions": [
+        "Current players, coaches, and staff of the league, association, or organization(s) governing the event. For college leagues/associations specifically, or where otherwise appropriate (as identified by the Exchange), this applies to current players/coaches/staff of the specific sport in <event> rather than the league/association as a whole (e.g., if the Division I Gonzaga Men’s Basketball Team is playing in <event>, this prohibition will restrict trades by current players/coaches/staff on NCAA Basketball, rather than all current players/coaches/staff in any NCAA sport).",
+        "Paid employees of the league and league participants",
+        "Owners of teams and the league",
+        "and household members and immediate family of all above",
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Sports"
+      ],
+      "category": "Sports",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/SOCCERTEAMTOTAL.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/SOCCERTEAMTOTAL.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "custom",
+      "last_updated_ts": "2026-10-15T08:08:18.921908Z",
+      "settlement_sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com"
+        }
+      ],
+      "tags": [
+        "Soccer"
+      ],
+      "ticker": "KXINTLFRIENDLYTEAMTOTAL",
+      "title": "Team Total"
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Politics"
+      ],
+      "category": "Politics",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/CABSEC.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/CABSEC.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "custom",
+      "last_updated_ts": "2026-10-15T08:02:28.792359Z",
+      "settlement_sources": [
+        {
+          "name": "Library of Congress",
+          "url": "https://www.congress.gov/"
+        }
+      ],
+      "tags": null,
+      "ticker": "KXSECAGRO",
+      "title": "Next Secretary of Agriculture"
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Financials"
+      ],
+      "category": "Financials",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/INXMINMAX.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/INXMINMAX.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "custom",
+      "last_updated_ts": "2026-11-20T20:01:06.08783Z",
+      "settlement_sources": [
+        {
+          "name": "For example, Google Finance",
+          "url": "https://www.google.com/finance/quote/.INX:INDEXSP?hl=en"
+        }
+      ],
+      "tags": [
+        "S&P 500",
+        "Stock Market",
+        "Indices"
+      ],
+      "ticker": "KXINXHIGH",
+      "title": "When will the S&P hit an all time high"
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Politics"
+      ],
+      "category": "Politics",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/BILLCOUNT.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/BILLCOUNT.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "custom",
+      "last_updated_ts": "2026-12-10T20:47:02.28482Z",
+      "settlement_sources": [
+        {
+          "name": "Library of Congress",
+          "url": "https://www.congress.gov/"
+        }
+      ],
+      "tags": [
+        "Congress"
+      ],
+      "ticker": "KXBUDGETRESH",
+      "title": "House budget resolution"
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Economics"
+      ],
+      "category": "Economics",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/REALWAGES.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/REALWAGES.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "custom",
+      "last_updated_ts": "2026-10-15T08:00:30.718899Z",
+      "settlement_sources": [
+        {
+          "name": "Bureau of Labor Statistics",
+          "url": "https://www.bls.gov/news.release/pdf/wkyeng.pdf"
+        }
+      ],
+      "tags": [
+        "Growth"
+      ],
+      "ticker": "KXREALWAGES",
+      "title": "Real wage growth"
+    },
+    {
+      "additional_prohibitions": [
+        "Current players, coaches, and staff of the league, association, or organization(s) governing the event. For college leagues/associations specifically, or where otherwise appropriate (as identified by the Exchange), this applies to current players/coaches/staff of the specific sport in <event> rather than the league/association as a whole (e.g., if the Division I Gonzaga Men’s Basketball Team is playing in <event>, this prohibition will restrict trades by current players/coaches/staff on NCAA Basketball, rather than all current players/coaches/staff in any NCAA sport).",
+        "Paid employees of the league and league participants",
+        "Owners of teams and the league",
+        "and household members and immediate family of all above",
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Sports"
+      ],
+      "category": "Sports",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/SOCCERADVANCEMETHOD.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/SOCCERADVANCEMETHOD.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "custom",
+      "last_updated_ts": "2026-10-15T08:08:18.921908Z",
+      "settlement_sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com"
+        }
+      ],
+      "tags": [
+        "Soccer"
+      ],
+      "ticker": "KXCLUBWCMOV",
+      "title": "Method of Victory"
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Elections"
+      ],
+      "category": "Elections",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/NEWPOPE.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/NEWPOPE.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "custom",
+      "last_updated_ts": "2026-11-25T21:26:51.525549Z",
+      "settlement_sources": [
+        {
+          "name": "ABC",
+          "url": "https://abcnews.go.com/"
+        },
+        {
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/"
+        },
+        {
+          "name": "MSNBC",
+          "url": "https://www.msnbc.com/"
+        },
+        {
+          "name": "The Wall Street Journal",
+          "url": "https://www.wsj.com/"
+        },
+        {
+          "name": "Semafor",
+          "url": "https://www.semafor.com/"
+        },
+        {
+          "name": "Bloomberg News",
+          "url": "https://www.bloomberg.com/news"
+        },
+        {
+          "name": "The Information",
+          "url": "https://www.theinformation.com/"
+        },
+        {
+          "name": "CBS",
+          "url": "https://www.cbsnews.com/"
+        },
+        {
+          "name": "NBC",
+          "url": "https://www.nbcnews.com/"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/"
+        },
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/"
+        },
+        {
+          "name": "the Vatican",
+          "url": "https://www.vatican.va/"
+        },
+        {
+          "name": "the Associated Press",
+          "url": "https://apnews.com/"
+        },
+        {
+          "name": "Politico",
+          "url": "https://www.politico.com/"
+        }
+      ],
+      "tags": [
+        "International elections"
+      ],
+      "ticker": "KXNEWPOPE",
+      "title": "New Pope"
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Climate and Weather"
+      ],
+      "category": "Climate and Weather",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/EMERGENCYSTL.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/EMERGENCYSTL.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "custom",
+      "last_updated_ts": "2026-10-15T08:14:10.229686Z",
+      "settlement_sources": [
+        {
+          "name": "National Weather Service (St. Louis, MO)",
+          "url": "https://forecast.weather.gov/product.php?site=LSX&product=CLI&issuedby=STL"
+        }
+      ],
+      "tags": [
+        "Hurricanes"
+      ],
+      "ticker": "KXEMERGENCYSTL",
+      "title": "Natural disaster hits St. Louis"
+    },
+    {
+      "additional_prohibitions": [
+        "Holders of federal and statewide public office.",
+        "Paid campaign staffers on Senate campaigns.",
+        "Anyone working in a vote-tallying capacity, or who has the potential ability to observe official vote counts before they are public.",
+        "Third-party vendors and contractors (and employees thereof) of Senatorial campaigns.",
+        "Paid employees of Democratic and Republican Party organizations, such as the Democratic Congressional Campaign Committee or the Republican National Committee.",
+        "Paid employees of Political Action Committees (PACs) and \"Super PACs\" (independent expenditure only political committees).",
+        "Paid employees of major polling organizations. This prohibition does not apply to all employees of an organization that contains a polling division (e.g. the prohibition does not apply to all employees of Quinnipiac University despite the presence of Quinnipiac University’s polling division). The Exchange shall determine which polling organizations constitute \"major\" and may modify that determination at any time, and will post publicly a list of those organizations on its website.",
+        "Employees of Decision Desks at major media organizations (including, but not necessarily exclusive to, Fox News, ABC News, AP, CNN, CBS News, Decision Desk HQ and NBC News). The Exchange shall determine which media organizations constitute \"major\" and may modify that determination at any time, and will post publicly a list of those organizations on its website.",
+        "All staff of the U.S. House of Representatives and its members.",
+        "All staff of the U.S. Senate and its members.",
+        "All staff of the Office of the President of the United States",
+        "All staff of the Office of the Vice President of the United States",
+        "All staff of the U.S. Supreme Court and its Justices"
+      ],
+      "categories": [
+        "Elections"
+      ],
+      "category": "Elections",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/SENATEPARTYNOM.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/SENATEPARTYNOM.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "one_off",
+      "last_updated_ts": "2026-12-08T19:32:48.980024Z",
+      "settlement_sources": [
+        {
+          "name": "Republican Party",
+          "url": "https://gop.com/"
+        },
+        {
+          "name": "Democratic Party",
+          "url": "https://democrats.org/"
+        }
+      ],
+      "tags": [
+        "Primaries"
+      ],
+      "ticker": "KXSENATEWYD",
+      "title": "Wyoming Democratic Senate nominee"
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Science and Technology"
+      ],
+      "category": "Science and Technology",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/AIINDEX.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/AIINDEX.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "monthly",
+      "last_updated_ts": "2026-10-15T08:00:30.718899Z",
+      "settlement_sources": [
+        {
+          "name": "Ramp AI Index",
+          "url": "https://ramp.com/data/ai-index"
+        }
+      ],
+      "tags": [
+        "AI",
+        "AI Indices"
+      ],
+      "ticker": "KXAIMANU",
+      "title": "Manufacturing AI adoption"
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract.",
+        "Any candidate currently listed as a market within this event"
+      ],
+      "categories": [
+        "Elections"
+      ],
+      "category": "Elections",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/GOVHEAD.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/GOVHEAD.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "one_off",
+      "last_updated_ts": "2026-12-04T01:50:48.13782Z",
+      "settlement_sources": [
+        {
+          "name": "Riigikogu",
+          "url": "https://www.riigikogu.ee/en/"
+        },
+        {
+          "name": "Government of Estonia",
+          "url": "https://www.valitsus.ee/en"
+        }
+      ],
+      "tags": [
+        "International elections",
+        "Rest of Europe"
+      ],
+      "ticker": "KXESTONIAPM",
+      "title": "Prime Minister of Estonia after the election"
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Financials"
+      ],
+      "category": "Financials",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/AUCTIONPRICE.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/AUCTIONPRICE.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "one_off",
+      "last_updated_ts": "2026-10-15T08:02:28.792359Z",
+      "settlement_sources": [
+        {
+          "name": "Artnet",
+          "url": "https://www.artnet.com/"
+        },
+        {
+          "name": "Artprice",
+          "url": "http://fr.artprice.com"
+        },
+        {
+          "name": "auction",
+          "url": "https://kalshi.com/"
+        },
+        {
+          "name": "auction house's official website and published results",
+          "url": "https://www.sothebys.com/"
+        },
+        {
+          "name": "Christie’s",
+          "url": "https://www.christies.com"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com"
+        },
+        {
+          "name": "Sotheby’s",
+          "url": "https://www.sothebys.com/"
+        },
+        {
+          "name": "the Associated Press",
+          "url": "https://apnews.com/"
+        },
+        {
+          "name": "the New York Times",
+          "url": "https://www.nytimes.com"
+        }
+      ],
+      "tags": null,
+      "ticker": "KXAUCTIONPIKACHU",
+      "title": "HOW MUCH WIL LOGAN PAULS 1997 Illustrator Pikachu BE "
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Entertainment"
+      ],
+      "category": "Entertainment",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/CRITICS.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/CRITICS.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "annual",
+      "last_updated_ts": "2026-12-10T22:04:40.425348Z",
+      "settlement_sources": [
+        {
+          "name": "Critics Choice Awards",
+          "url": "https://www.criticschoice.com/"
+        }
+      ],
+      "tags": [
+        "Critics Choice Awards"
+      ],
+      "ticker": "KXCRITICSCOST",
+      "title": "Critics Choice Award for Best Costume Design"
+    },
+    {
+      "additional_prohibitions": [
+        "Persons who are employed by any of the Source Agencies are not permitted to trade on the Contract.",
+        "Persons who hold any material, non-public information on the Underlying are not permitted to trade on the Contract."
+      ],
+      "categories": [
+        "Politics"
+      ],
+      "category": "Politics",
+      "contract_terms_url": "https://assets.kalshi.com/contract_terms/TRANSCARE.pdf",
+      "contract_url": "https://assets.kalshi.com/regulatory/product-certifications/TRANSCARE.pdf",
+      "exchange_index": 0,
+      "fee_multiplier": 1,
+      "fee_type": "quadratic",
+      "frequency": "custom",
+      "last_updated_ts": "2026-11-25T21:29:52.411362Z",
+      "settlement_sources": [
+        {
+          "name": "White House",
+          "url": "https://whitehouse.gov/"
+        },
+        {
+          "name": "The New York Times",
+          "url": "https://www.nytimes.com/"
+        }
+      ],
+      "tags": null,
+      "ticker": "KXTRANSCARE",
+      "title": "Transgender gender-affirming care"
+    }
+  ]
+}

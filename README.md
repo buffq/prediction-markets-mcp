@@ -7,6 +7,7 @@
 [![Node >=20](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 [![Zero Browser](https://img.shields.io/badge/runtime-pure--HTTP%20%7C%20zero%20API%20key-0ea5e9.svg)](#architecture)
+[![Glama MCP Server](https://glama.ai/mcp/servers/buffq/prediction-markets-mcp/badges/score.svg)](https://glama.ai/mcp/servers/buffq/prediction-markets-mcp)
 
 [English](./README.md) | [简体中文](./README_CN.md)
 

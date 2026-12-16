@@ -7,6 +7,8 @@
 [![Node >=20](https://img.shields.io/badge/node-%3E%3D20.0.0-brightgreen.svg)](https://nodejs.org)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-buffq-prediction-markets-mcp-a0146aec/badge.svg)](https://www.tensorblock.co/mcp/servers/github-buffq-prediction-markets-mcp-a0146aec)
+
 [English](./README.md) | [简体中文](./README_CN.md)
 
 直连官方公开 **Polymarket（Gamma + CLOB）** 与 **Kalshi（Trade API v2）** JSON 接口，**无需 API Key、无需无头浏览器**，运行时仅依赖 1 个轻量包（`zod`），内存峰值 `< 100 MB`。

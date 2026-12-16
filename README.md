@@ -9,6 +9,8 @@
 [![Zero Browser](https://img.shields.io/badge/runtime-pure--HTTP%20%7C%20zero%20API%20key-0ea5e9.svg)](#architecture)
 [![Glama MCP Server](https://glama.ai/mcp/servers/buffq/prediction-markets-mcp/badges/score.svg)](https://glama.ai/mcp/servers/buffq/prediction-markets-mcp)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-buffq-prediction-markets-mcp-a0146aec/badge.svg)](https://www.tensorblock.co/mcp/servers/github-buffq-prediction-markets-mcp-a0146aec)
+
 [English](./README.md) | [简体中文](./README_CN.md)
 
 Query official public **Polymarket (Gamma + CLOB)** and **Kalshi (Trade API v2)** JSON APIs directly from your terminal, Node.js scripts, or AI agents (Claude, Cursor, Windsurf, Antigravity) with **zero API keys**, **zero headless browsers**, and **only 1 runtime dependency (`zod`)**.
